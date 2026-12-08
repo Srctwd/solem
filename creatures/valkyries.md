@@ -1,7 +1,7 @@
 # Valkyries
 
 - Type: Humanoid
-- Classes: Battlemages
+- Fighting: Battlemages
 - Rarity: Rare
 
 ## Physical Appearance
