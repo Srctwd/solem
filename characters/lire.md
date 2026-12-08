@@ -7,12 +7,12 @@
 ## Abilities
 - [Mana Leak](../magic/mana%20leak.md)
 - Archery
-- Mana infusion (After meeting solem in year ~100 after the labyrinth)
+- Mana infusion (After meeting solem in year ~90 after the labyrinth)
 - Arcane Marskmanship (After meeting solem, she can infuse her arrows with the elements or magic)
 
 ### Mana Leak
 Lire wasn't born with the elves innate ability to drain mana, instead, she learnt later she had a different innate talent.
-She can cause her mana to leak, atracting wise and other beasts drawn to mana.
+She can cause her mana to leak, atracting wisse and other beasts drawn to mana.
 
 ### Archery
 Because Lire wasn't born with a way to gather mana, she was taught survival, archery and beast mastery for longer instead of spell casting.

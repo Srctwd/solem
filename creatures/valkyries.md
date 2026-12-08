@@ -1,5 +1,7 @@
 # Valkyries
 
+Valkyries are humanoid creatures that live in the deeper and remote regions. Rare, are usually only seen on long expeditions or rare encounters.
+
 - Type: Humanoid
 - Fighting: Battlemages
 - Rarity: Rare
